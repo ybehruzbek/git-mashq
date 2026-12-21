@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dars qoidalari
+.venv/
+.idea/
+.env.*
+!.env.example
